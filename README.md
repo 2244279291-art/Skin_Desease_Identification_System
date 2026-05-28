@@ -1,0 +1,2 @@
+# Skin_Desease_Identification_System
+皮肤病检测小项目
